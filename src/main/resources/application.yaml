@@ -1,0 +1,10 @@
+spring:
+  ai:
+    ollama:
+      init:
+        pull-model-strategy: when_missing
+        embedding:
+          include: true
+      chat:
+        options:
+          model: llama3.1:8b
